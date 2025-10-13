@@ -73,7 +73,7 @@ console.log('loading model');
     const action3 = mixer.clipAction(clip3);
       
     action.play();
-    action2.play();
+    //action2.play();
     action3.play();   
 
     // FOR PLAYING ALL THE ACTIONS AT ONCE
